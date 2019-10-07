@@ -517,7 +517,7 @@ In the future, you will likely want to take snapshots before each upgrade, and r
 
     # zfs create rpool/home/YOURUSERNAME
     # adduser YOURUSERNAME
-    # cp -a /etc/skel/.[!.]* /home/YOURUSERNAME
+    # cp -a /etc/skel/. /home/YOURUSERNAME
     # chown -R YOURUSERNAME:YOURUSERNAME /home/YOURUSERNAME
 
 6.7  Add your user account to the default set of groups for an administrator:
