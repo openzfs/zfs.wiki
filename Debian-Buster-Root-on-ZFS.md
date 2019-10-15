@@ -445,7 +445,7 @@ Later, once the system has rebooted twice and you are sure everything is working
     Found initrd image: /boot/initrd.img-4.19.0-6-amd64
     done
 
-* Ignore errors from `osprober`, if present.
+**Note:** Ignore errors from `osprober`, if present.
 
 5.6  Install the boot loader
 
@@ -635,7 +635,7 @@ If you prefer the graphical boot process, you can re-enable it now. If you are u
 
     $ sudo update-grub
 
-* Ignore errors from `osprober`, if present.
+**Note:** Ignore errors from `osprober`, if present.
 
 9.5  Optional: For LUKS installs only, backup the LUKS header:
 
