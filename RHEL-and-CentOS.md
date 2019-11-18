@@ -1,6 +1,6 @@
 [kABI-tracking kmod][kmod] or [DKMS][dkms] style packages are provided for RHEL / CentOS based distributions from the official zfsonlinux.org repository. These packages track the official ZFS on Linux tags and are updated as new versions are released.  Packages are available for the following configurations:
 
-**EL Releases:** 6.x, 7.x  
+**EL Releases:** 6.x, 7.x, 8.x  
 **Architectures:** x86_64  
 
 To simplify installation a zfs-release package is provided which includes a zfs.repo configuration file and the ZFS on Linux public signing key.  All official ZFS on Linux packages are signed using this key, and by default yum will verify a package's signature before allowing it be to installed.  Users are strongly encouraged to verify the authenticity of the ZFS on Linux public key using the fingerprint listed here.
@@ -12,6 +12,7 @@ To simplify installation a zfs-release package is provided which includes a zfs.
 **EL7.5 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_5.noarch.rpm  
 **EL7.6 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_6.noarch.rpm  
 **EL7.7 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_7.noarch.rpm  
+**EL8.0 Package:** http://download.zfsonlinux.org/epel/zfs-release.el8_0.noarch.rpm  
 **Note:** Starting with EL7.7 **zfs-0.8** will become the default, EL7.6 and older will continue to track the **zfs-0.7** point releases.
 
 **Download from:** [pgp.mit.edu][pubkey]  
