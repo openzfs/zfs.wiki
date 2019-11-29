@@ -109,7 +109,7 @@ $ for file in *.deb; do sudo gdebi -q --non-interactive $file; done
 
 ### DKMS
 
-Building rpm-based DKMS and user packages can be done as follows:
+Building deb-based DKMS and user packages can be done as follows:
 
 ```sh
 $ sudo apt-get install dkms
