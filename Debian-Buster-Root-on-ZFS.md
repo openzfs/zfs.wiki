@@ -322,7 +322,7 @@ Customize this file if the system is not a DHCP client.
     deb-src http://deb.debian.org/debian buster-backports main contrib
     
     vi /mnt/etc/apt/preferences.d/90_zfs
-    Package: libnvpair1linux libuutil1linux libzfs2linux libzpool2linux zfs-dkms zfs-initramfs zfs-test zfsutils-linux zfsutils-linux-dev zfs-zed
+    Package: libnvpair1linux libuutil1linux libzfs2linux libzfslinux-dev libzpool2linux python3-pyzfs pyzfs-doc spl spl-dkms zfs-dkms zfs-dracut zfs-initramfs zfs-test zfsutils-linux zfsutils-linux-dev zfs-zed
     Pin: release n=buster-backports
     Pin-Priority: 990
 
