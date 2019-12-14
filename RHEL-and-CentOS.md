@@ -65,7 +65,7 @@ To install DKMS style packages issue the following yum commands.  First add the 
 
 ```
 $ sudo yum install epel-release
-$ sudo yum install kernel-devel zfs
+$ sudo yum install "kernel-devel-uname-r == $(uname -r)" zfs
 ```
 
 ## Important Notices
