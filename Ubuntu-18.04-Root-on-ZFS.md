@@ -549,7 +549,7 @@ For the second and subsequent disks (increment ubuntu-2 to -3, etc.):
     dd if=/dev/disk/by-id/scsi-SATA_disk1-part2 \
        of=/dev/disk/by-id/scsi-SATA_disk2-part2
     efibootmgr -c -g -d /dev/disk/by-id/scsi-SATA_disk2 \
-        -p 3 -L "ubuntu-2" -l '\EFI\ubuntu\grubx64.efi'
+        -p 2 -L "ubuntu-2" -l '\EFI\ubuntu\grubx64.efi'
 
     mount /boot/efi
 
