@@ -41,7 +41,7 @@
 [roadmap]: https://github.com/zfsonlinux/zfs/milestones
 [openzfs-devel]: http://open-zfs.org/wiki/Developer_resources
 [openzfs-tracking]: http://build.zfsonlinux.org/openzfs-tracking.html
-[buildbot-status]: http://build.zfsonlinux.org/tgrid?length=100&branch=master&category=Tests&rev_order=desc
+[buildbot-status]: http://build.zfsonlinux.org/tgrid?length=100&branch=master&category=Platforms&rev_order=desc
 [control-buildbot]: https://github.com/zfsonlinux/zfs/wiki/Buildbot-Options
 [known-zts-failures]: http://build.zfsonlinux.org/known-issues.html
 [ZFS-Transaction-Delay]: https://github.com/zfsonlinux/zfs/wiki/ZFS-Transaction-Delay
