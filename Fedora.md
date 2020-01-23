@@ -6,8 +6,6 @@ Only [DKMS][dkms] style packages can be provided for Fedora from the official zf
 To simplify installation a zfs-release package is provided which includes a zfs.repo configuration file and the ZFS on Linux public signing key.  All official ZFS on Linux packages are signed using this key, and by default both yum and dnf will verify a package's signature before allowing it be to installed.  Users are strongly encouraged to verify the authenticity of the ZFS on Linux public key using the fingerprint listed here.
 
 **Location:** /etc/pki/rpm-gpg/RPM-GPG-KEY-zfsonlinux  
-**Fedora 28 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc28.noarch.rpm  
-**Fedora 29 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc29.noarch.rpm  
 **Fedora 30 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc30.noarch.rpm  
 **Fedora 31 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc31.noarch.rpm  
 **Download from:** [pgp.mit.edu][pubkey]  
