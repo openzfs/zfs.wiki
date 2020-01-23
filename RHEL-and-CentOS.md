@@ -7,8 +7,6 @@ To simplify installation a zfs-release package is provided which includes a zfs.
 
 **Location:** /etc/pki/rpm-gpg/RPM-GPG-KEY-zfsonlinux  
 **EL6 Package:** http://download.zfsonlinux.org/epel/zfs-release.el6.noarch.rpm  
-**EL7.3 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_3.noarch.rpm  
-**EL7.4 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_4.noarch.rpm  
 **EL7.5 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_5.noarch.rpm  
 **EL7.6 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_6.noarch.rpm  
 **EL7.7 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_7.noarch.rpm  
