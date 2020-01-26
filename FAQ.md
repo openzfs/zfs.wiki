@@ -29,7 +29,7 @@
  
 ## What is ZFS on Linux
 
-The ZFS on Linux project is an implementation of [OpenZFS][OpenZFS] designed to work in a Linux environment.  OpenZFS is an outstanding storage platform that encompasses the functionality of traditional filesystems, volume managers, and more, with consistent reliability, functionality and performance across all distributions  Additional information about OpenZFS can be found in the [OpenZFS wikipedia article][wikipedia].
+The ZFS on Linux project is an implementation of [OpenZFS][OpenZFS] designed to work in a Linux environment.  OpenZFS is an outstanding storage platform that encompasses the functionality of traditional filesystems, volume managers, and more, with consistent reliability, functionality and performance across all distributions.  Additional information about OpenZFS can be found in the [OpenZFS wikipedia article][wikipedia].
 
 ## Hardware Requirements
 
