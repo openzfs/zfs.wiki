@@ -476,6 +476,8 @@ If you are creating a mirror or raidz topology, repeat the `grub-install` comman
     grub-install --target=x86_64-efi --efi-directory=/boot/efi \
         --bootloader-id=debian --recheck --no-floppy
 
+It is not necessary to specify the disk here. If you are creating a mirror or raidz topology, the additional disks will be handled later.
+
 5.7  Verify that the ZFS module is installed:
 
     ls /boot/grub/*/zfs.mod
