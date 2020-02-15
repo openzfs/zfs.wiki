@@ -390,9 +390,9 @@ This ensures that `bpool` is always imported, regardless of whether `/etc/zfs/zp
     
     [Install]
     WantedBy=zfs-import.target
+```
 
     systemctl enable zfs-import-bpool.service
-```
 
 4.11  Optional (but recommended): Mount a tmpfs to /tmp
 
