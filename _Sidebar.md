@@ -3,6 +3,7 @@
   * [ArchLinux][arch]
   * [[Debian]]
   * [[Fedora]]
+  * [FreeBSD][freebsd]
   * [Gentoo][gentoo]
   * [openSUSE][opensuse]
   * [[RHEL and CentOS]]
@@ -35,6 +36,7 @@
 
 [arch]: https://wiki.archlinux.org/index.php/ZFS
 [gentoo]: https://wiki.gentoo.org/wiki/ZFS
+[freebsd]: https://zfsonfreebsd.github.io/ZoF/
 [opensuse]: https://software.opensuse.org/package/zfs
 [releases]: https://github.com/zfsonlinux/zfs/releases
 [issues]: https://github.com/zfsonlinux/zfs/issues
