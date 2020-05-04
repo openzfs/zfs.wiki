@@ -2665,7 +2665,7 @@ See also the `zpool` `large_blocks` feature.
 | Range | 0=compress metadata, 1=do not compress metadata 
 | Default | 0
 | Change | Dynamic
-| Versions Affected | from v0.6.0 to v0.8.0 (removed in [this commit](https://github.com/openzfs/zfs/commit/b1d217338a51b025b802ebf6a759f45dcd8e3b4c))
+| Versions Affected | from v0.6.0 to v0.8.0
 
 ### zfs_metaslab_fragmentation_threshold
 Allow metaslabs to keep their active state as long as their fragmentation
