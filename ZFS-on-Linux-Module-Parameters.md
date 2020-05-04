@@ -3434,8 +3434,8 @@ parameter is used instead of `zfs_vdev_aggregation_limit`
 | When to change | If the workload does not benefit from aggregation, the `zfs_vdev_aggregation_limit` can be reduced to avoid aggregation attempts
 | Data Type | int
 | Units | bytes
-| Range | 0 to 131,072 (default) or 16,777,216 (if `zpool` `large_blocks` feature is enabled)
-| Default | 131,072 (128 KiB)
+| Range | 0 to 1,048,576 (default) or 16,777,216 (if `zpool` `large_blocks` feature is enabled)
+| Default | 1,048,576, or 131,072 for <v0.8
 | Change | Dynamic
 | Verification | ZFS aggregation is observed with `zpool iostat -r` and the block scheduler merging is observed with `iostat -x`
 | Versions Affected | all
