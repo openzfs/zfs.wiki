@@ -8,6 +8,7 @@ To simplify installation a zfs-release package is provided which includes a zfs.
 **Location:** /etc/pki/rpm-gpg/RPM-GPG-KEY-zfsonlinux  
 **Fedora 30 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc30.noarch.rpm  
 **Fedora 31 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc31.noarch.rpm  
+**Fedora 32 Package:** http://download.zfsonlinux.org/fedora/zfs-release.fc32.noarch.rpm  
 **Download from:** [pgp.mit.edu][pubkey]  
 **Fingerprint:** C93A FFFD 9F3F 7B03 C310  CEB6 A9D5 A1C0 F14A B620
 
