@@ -10,6 +10,7 @@ To simplify installation a zfs-release package is provided which includes a zfs.
 **EL7.5 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_5.noarch.rpm  
 **EL7.6 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_6.noarch.rpm  
 **EL7.7 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_7.noarch.rpm  
+**EL7.8 Package:** http://download.zfsonlinux.org/epel/zfs-release.el7_8.noarch.rpm  
 **EL8.0 Package:** http://download.zfsonlinux.org/epel/zfs-release.el8_0.noarch.rpm  
 **EL8.1 Package:** http://download.zfsonlinux.org/epel/zfs-release.el8_1.noarch.rpm  
 **Note:** Starting with EL7.7 **zfs-0.8** will become the default, EL7.6 and older will continue to track the **zfs-0.7** point releases.
