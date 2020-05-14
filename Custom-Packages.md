@@ -84,7 +84,7 @@ The key thing to know when building a kmod package is that a specific Linux kern
 
 ```sh
 $ cd zfs
-$ ./configure
+$ ./configure --enable-systemd
 $ make -j1 deb-utils deb-kmod
 $ for file in *.deb; do sudo gdebi -q --non-interactive $file; done
 ```
@@ -96,7 +96,7 @@ Building deb-based DKMS and user packages can be done as follows:
 ```sh
 $ sudo apt-get install dkms
 $ cd zfs
-$ ./configure
+$ ./configure --enable-systemd
 $ make -j1 deb-utils deb-dkms
 $ for file in *.deb; do sudo gdebi -q --non-interactive $file; done
 ```
