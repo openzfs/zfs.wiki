@@ -1,1 +1,1 @@
-# Create a New Test
+[Go to OpenZFS documentation.](https://openzfs.github.io/openzfs-docs/)

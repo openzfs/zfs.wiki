@@ -1,16 +1,20 @@
+**This page will be moved to: https://openzfs.github.io/openzfs-docs/Developer%20Resources/OpenZFS%20Exceptions.html**
+
+**DON'T EDIT THIS PAGE!**
+
 Commit exceptions used to explicitly reference a given Linux commit.
 These exceptions are useful for a variety of reasons.
 
 **This page is used to generate [OpenZFS Tracking](http://build.zfsonlinux.org/openzfs-tracking.html) page.**
 
 #### Format:
-- `<openzfs issue>|-|<comment>` - 
-The OpenZFS commit isn't applicable to Linux, or 
+- `<openzfs issue>|-|<comment>` -
+The OpenZFS commit isn't applicable to Linux, or
 the OpenZFS -> ZFS on Linux commit matching is unable to associate
 the related commits due to lack of information (denoted by a -).
-- `<openzfs issue>|<commit>|<comment>` - 
+- `<openzfs issue>|<commit>|<comment>` -
 The fix was merged to Linux prior to their being an OpenZFS issue.
-- `<openzfs issue>|!|<comment>` - 
+- `<openzfs issue>|!|<comment>` -
 The commit is applicable but not applied for the reason described in the comment.
 
 OpenZFS issue id | status/ZFS commit | comment
@@ -43,7 +47,7 @@ OpenZFS issue id | status/ZFS commit | comment
 8942|650258d7|
 8941|390d679a|
 8858|-       |Not applicable to Linux
-8856|-       |Not applicable to Linux due to Encryption (b525630) 
+8856|-       |Not applicable to Linux due to Encryption (b525630)
 8809|!       |Adding libfakekernel needs to be done by refactoring existing code.
 8713|871e0732|
 8661|1ce23dca|
@@ -92,7 +96,7 @@ OpenZFS issue id | status/ZFS commit | comment
 7542|-      |The Linux libshare code differs significantly from the upstream OpenZFS code.  Since this change doesn't address a Linux specific issue it doesn't need to be ported.  The eventual plan is to retire all of the existing libshare code and use the ZED to more flexibly control filesystem sharing.
 7512|-      |None of the illumos build system is used under Linux.
 7497|-      |DTrace is isn't readily available under Linux.
-7446|!      |Need to assess applicability to Linux.	
+7446|!      |Need to assess applicability to Linux.
 7430|68cbd56|
 7402|690fe64|
 7345|058ac9b|
@@ -137,7 +141,7 @@ OpenZFS issue id | status/ZFS commit | comment
 6249|6bb24f4|
 6248|6bb24f4|
 6220|-      |The b_thawed debug code was unused under Linux and removed.
-6209|-      |The Linux user space mutex implementation is based on phtread primitives. 
+6209|-      |The Linux user space mutex implementation is based on phtread primitives.
 6095|f866a4ea|
 6091|c11f100|
 5984|480f626|
