@@ -1,3 +1,3 @@
-This page was moved to: https://openzfs.github.io/openzfs-docs/Basics%20concepts/dRAID%20Howto.html
+This page was moved to: https://openzfs.github.io/openzfs-docs/Basic%20Concepts/dRAID%20Howto.html
 
 [Go to OpenZFS documentation.](https://openzfs.github.io/openzfs-docs/)
